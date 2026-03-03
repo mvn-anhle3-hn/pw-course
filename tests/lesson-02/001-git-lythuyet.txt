@@ -1,0 +1,5 @@
+Giải thích các câu lệnh：
+    - git init (init stand for initializes): dùng để khởi tạo git.
+    - git add <file name> đưa một file cụ thể từ Working Directory vào Staging Area.
+    - git add .: để add toàn bộ file đã thay đổi trong thư mục hiện tại (và các thư mục con) vào Staging Area.
+    - git commit -m "message": để lưu lại các thay đổi đã được add vào Staging Area thành một version mới.

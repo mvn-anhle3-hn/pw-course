@@ -1,0 +1,12 @@
+a. Tạo 3 file: file1, file2, file3 
+    Ans: 3 file này trong Working Directory 
+b. Chạy lệnh: git init
+    Ans: khởi tạo git cho project này, 3 file vẫn trong Working Directory
+c. Chạy lệnh: git commit -m”init project”
+    Ans: 3 file vẫn trong Working Directory vì chưa được add trước khi commit > không tạp commit mới 
+d. Chạy lệnh: git add file1
+    Ans: file1 được chuyển vào Staging Area
+e. Chạy lệnh: git commit -m”add file1”
+    Ans: Tạo một version mới chuyển file1 được lưu vào Repository 
+f. Chạy lệnh: git commit -m”add file”
+    Ans: Không tạo version mới vì không có gì thay đổi 
