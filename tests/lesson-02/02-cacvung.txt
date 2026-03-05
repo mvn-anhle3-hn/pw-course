@@ -1,5 +1,5 @@
 a. Tạo 3 file: file1, file2, file3 
-    Ans: 3 file này trong Working Directory 
+    Ans: 3 file này trong vùng local vì sử dụng lệnh "git init" để khởi tạo git 
 b. Chạy lệnh: git init
     Ans: khởi tạo git cho project này, 3 file vẫn trong Working Directory
 c. Chạy lệnh: git commit -m”init project”
