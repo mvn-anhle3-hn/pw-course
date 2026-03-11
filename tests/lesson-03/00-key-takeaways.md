@@ -12,7 +12,7 @@
   - Un-stage all file:
     ` git restore --staged .`
 - Un-commit từ Repository => Staging Area:
-  `git reset --soft HEAD ~1`
+  `git reset --soft HEAD~1`
 - Un-commit từ Repository => Working Directory:
   `git reset HEAD~1`
 
@@ -90,7 +90,7 @@ for (<điều kiện khởi tạo>; <điều kiện lặp>; <cập nhật>) {
   - VD: mai_anh, maiAnh
   - Đặt tên biến, hàm
 - PascalCase: tên của nhà toán học Pascal; tất cả các chữ cái đầu viết hoa
-  - VD: MaiAnh
+  - VD: maiAnh
   - đặt tên class
 
 ### Console.log
@@ -99,7 +99,7 @@ for (<điều kiện khởi tạo>; <điều kiện lặp>; <cập nhật>) {
 
 `console.log(‘Toi la Mai Anh);`
 
-`console.log(“Toi la Nguyên Hà);`
+`console.log(“Toi la Nguyên Hà");`
 
 - Sử dụng kèm với variable
 
